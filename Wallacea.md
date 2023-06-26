@@ -25,5 +25,5 @@ Wallacea is a password storing application that allows the user to keep their pa
 
 <img width="196" alt="startup" src="https://github.com/Scott-Yuk/scott-yuk.github.io/assets/97860870/d755ecb1-766f-4665-947d-08a6ef82ae87">
 
-
+5. Now that the program is running locally you are able to test the site.
 
