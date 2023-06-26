@@ -27,3 +27,5 @@ Wallacea is a password storing application that allows the user to keep their pa
 
 5. Now that the program is running locally you are able to test the site.
 
+### Security Notes
+As testing was done manually, the program is very straight forward with no automation. A few errors may still be present in the program, but edits and updates are welcome.
